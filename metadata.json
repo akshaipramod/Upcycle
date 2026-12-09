@@ -1,0 +1,6 @@
+{
+  "name": "Upcycle",
+  "description": "Scan household, textile, or industrial items with AI to route them to Reuse, Recycle, or Upcycle workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
